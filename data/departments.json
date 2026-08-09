@@ -1,0 +1,22 @@
+[
+  {
+    "id": "cse",
+    "name": "Computer Science and Engineering",
+    "code": "CSE",
+    "school_id": "soe",
+    "campus_id": "gcu",
+    "hod_name": "Dr. H. Barua",
+    "description": "CSE Department",
+    "status": "Active"
+  },
+  {
+    "id": "ece",
+    "name": "Electronics and Communication Engineering",
+    "code": "ECE",
+    "school_id": "soe",
+    "campus_id": "gcu",
+    "hod_name": "Dr. M. Saikia",
+    "description": "ECE Department",
+    "status": "Active"
+  }
+]

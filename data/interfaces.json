@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Overview",
+    "route_path": "/admin",
+    "required_permission": "admin:dashboard",
+    "is_navigation_item": true,
+    "icon": "Overview",
+    "display_order": 1
+  },
+  {
+    "label": "Student Directory",
+    "route_path": "/admin/students",
+    "required_permission": "students:read",
+    "is_navigation_item": true,
+    "icon": "Student Directory",
+    "display_order": 2
+  },
+  {
+    "label": "Add Student",
+    "route_path": "/admin/add-student",
+    "required_permission": "students:write",
+    "is_navigation_item": true,
+    "icon": "Add Student",
+    "display_order": 3
+  }
+]

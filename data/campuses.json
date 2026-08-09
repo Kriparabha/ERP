@@ -1,0 +1,18 @@
+[
+  {
+    "id": "gcu",
+    "name": "GCU",
+    "location": "Main",
+    "established_year": "2012",
+    "description": "Girijananda Chowdhury University main campus",
+    "status": "Active"
+  },
+  {
+    "id": "tezpur",
+    "name": "Tezpur",
+    "location": "Tezpur, Assam",
+    "established_year": "2015",
+    "description": "Tezpur constituent campus",
+    "status": "Active"
+  }
+]

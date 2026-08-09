@@ -1,0 +1,43 @@
+[
+  {
+    "name": "admin",
+    "description": "Administrator with full dashboard control",
+    "permissions": [
+      "admin:dashboard",
+      "students:read",
+      "students:write",
+      "fees:read",
+      "fees:write",
+      "documents:read",
+      "system:settings"
+    ]
+  },
+  {
+    "name": "registrar",
+    "description": "Registrar Staff with student management capabilities",
+    "permissions": [
+      "admin:dashboard",
+      "students:read",
+      "students:write",
+      "documents:read"
+    ]
+  },
+  {
+    "name": "finance",
+    "description": "Finance Staff with fee auditing capabilities",
+    "permissions": [
+      "admin:dashboard",
+      "fees:read",
+      "fees:write",
+      "documents:read"
+    ]
+  },
+  {
+    "name": "student",
+    "description": "Enrolled Student",
+    "permissions": [
+      "student:dashboard",
+      "student:documents"
+    ]
+  }
+]

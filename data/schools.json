@@ -1,0 +1,29 @@
+[
+  {
+    "id": "cls",
+    "name": "Center for Legal Studies",
+    "code": "CLS",
+    "campus_id": "gcu",
+    "dean_name": "Dr. A. Roy",
+    "description": "Legal Studies School",
+    "status": "Active"
+  },
+  {
+    "id": "cms",
+    "name": "Centre for Multidisciplinary Studies",
+    "code": "CMS",
+    "campus_id": "gcu",
+    "dean_name": "Dr. P. Sen",
+    "description": "Multidisciplinary Studies",
+    "status": "Active"
+  },
+  {
+    "id": "soe",
+    "name": "School Of Engineering and Technology",
+    "code": "SOE",
+    "campus_id": "gcu",
+    "dean_name": "Dr. K. Rabha",
+    "description": "Engineering and Technology",
+    "status": "Active"
+  }
+]

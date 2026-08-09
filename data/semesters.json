@@ -1,0 +1,442 @@
+[
+  {
+    "id": "cse-sem1",
+    "course_id": "cse",
+    "name": "Semester 1",
+    "total_fee": 47000,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 5000
+      }
+    ]
+  },
+  {
+    "id": "cse-sem2",
+    "course_id": "cse",
+    "name": "Semester 2",
+    "total_fee": 47000,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 5000
+      }
+    ]
+  },
+  {
+    "id": "cse-sem3",
+    "course_id": "cse",
+    "name": "Semester 3",
+    "total_fee": 47000,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 5000
+      }
+    ]
+  },
+  {
+    "id": "cse-sem4",
+    "course_id": "cse",
+    "name": "Semester 4",
+    "total_fee": 47000,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 5000
+      }
+    ]
+  },
+  {
+    "id": "cse-sem5",
+    "course_id": "cse",
+    "name": "Semester 5",
+    "total_fee": 47000,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 5000
+      }
+    ]
+  },
+  {
+    "id": "cse-sem6",
+    "course_id": "cse",
+    "name": "Semester 6",
+    "total_fee": 47000,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 5000
+      }
+    ]
+  },
+  {
+    "id": "cse-sem7",
+    "course_id": "cse",
+    "name": "Semester 7",
+    "total_fee": 47000,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 5000
+      }
+    ]
+  },
+  {
+    "id": "cse-sem8",
+    "course_id": "cse",
+    "name": "Semester 8",
+    "total_fee": 47000,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 5000
+      }
+    ]
+  },
+  {
+    "id": "civil-sem1",
+    "course_id": "civil",
+    "name": "Semester 1",
+    "total_fee": 45500,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 3500
+      }
+    ]
+  },
+  {
+    "id": "civil-sem2",
+    "course_id": "civil",
+    "name": "Semester 2",
+    "total_fee": 45500,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 3500
+      }
+    ]
+  },
+  {
+    "id": "civil-sem3",
+    "course_id": "civil",
+    "name": "Semester 3",
+    "total_fee": 45500,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 3500
+      }
+    ]
+  },
+  {
+    "id": "civil-sem4",
+    "course_id": "civil",
+    "name": "Semester 4",
+    "total_fee": 45500,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 3500
+      }
+    ]
+  },
+  {
+    "id": "civil-sem5",
+    "course_id": "civil",
+    "name": "Semester 5",
+    "total_fee": 45500,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 3500
+      }
+    ]
+  },
+  {
+    "id": "civil-sem6",
+    "course_id": "civil",
+    "name": "Semester 6",
+    "total_fee": 45500,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 3500
+      }
+    ]
+  },
+  {
+    "id": "civil-sem7",
+    "course_id": "civil",
+    "name": "Semester 7",
+    "total_fee": 45500,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 3500
+      }
+    ]
+  },
+  {
+    "id": "civil-sem8",
+    "course_id": "civil",
+    "name": "Semester 8",
+    "total_fee": 45500,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 40000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 2000
+      },
+      {
+        "name": "Lab Fee",
+        "amount": 3500
+      }
+    ]
+  },
+  {
+    "id": "bae-sem1",
+    "course_id": "ba-english",
+    "name": "Semester 1",
+    "total_fee": 28500,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 25000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 1500
+      },
+      {
+        "name": "Library Fee",
+        "amount": 2000
+      }
+    ]
+  },
+  {
+    "id": "bae-sem2",
+    "course_id": "ba-english",
+    "name": "Semester 2",
+    "total_fee": 28500,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 25000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 1500
+      },
+      {
+        "name": "Library Fee",
+        "amount": 2000
+      }
+    ]
+  },
+  {
+    "id": "bae-sem3",
+    "course_id": "ba-english",
+    "name": "Semester 3",
+    "total_fee": 28500,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 25000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 1500
+      },
+      {
+        "name": "Library Fee",
+        "amount": 2000
+      }
+    ]
+  },
+  {
+    "id": "bae-sem4",
+    "course_id": "ba-english",
+    "name": "Semester 4",
+    "total_fee": 28500,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 25000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 1500
+      },
+      {
+        "name": "Library Fee",
+        "amount": 2000
+      }
+    ]
+  },
+  {
+    "id": "bae-sem5",
+    "course_id": "ba-english",
+    "name": "Semester 5",
+    "total_fee": 28500,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 25000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 1500
+      },
+      {
+        "name": "Library Fee",
+        "amount": 2000
+      }
+    ]
+  },
+  {
+    "id": "bae-sem6",
+    "course_id": "ba-english",
+    "name": "Semester 6",
+    "total_fee": 28500,
+    "fee_breakdown": [
+      {
+        "name": "Tuition Fee",
+        "amount": 25000
+      },
+      {
+        "name": "Exam Fee",
+        "amount": 1500
+      },
+      {
+        "name": "Library Fee",
+        "amount": 2000
+      }
+    ]
+  }
+]

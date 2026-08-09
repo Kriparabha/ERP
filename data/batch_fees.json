@@ -1,0 +1,142 @@
+[
+  {
+    "id": "fee1",
+    "course_id": "cse",
+    "batch_id": "2024",
+    "term": "3rd Semester",
+    "fee_name": "3rd Semester Fee",
+    "amount": 57500,
+    "due_date": "30/08/2024",
+    "status": "active"
+  },
+  {
+    "id": "fee2",
+    "course_id": "cse",
+    "batch_id": "2024",
+    "term": "4th Semester",
+    "fee_name": "4th Semester Fee",
+    "amount": 45500,
+    "due_date": "30/01/2025",
+    "status": "active"
+  },
+  {
+    "id": "fee3",
+    "course_id": "cse",
+    "batch_id": "2024",
+    "term": "5th Semester",
+    "fee_name": "5th Semester Fee",
+    "amount": 45500,
+    "due_date": "30/08/2025",
+    "status": "active"
+  },
+  {
+    "id": "fee4",
+    "course_id": "cse",
+    "batch_id": "2024",
+    "term": "6th Semester",
+    "fee_name": "6th Semester Fee",
+    "amount": 45500,
+    "due_date": "30/01/2026",
+    "status": "active"
+  },
+  {
+    "id": "fee5",
+    "course_id": "cse",
+    "batch_id": "2024",
+    "term": "7th Semester",
+    "fee_name": "7th Semester Fee",
+    "amount": 45500,
+    "due_date": "30/08/2026",
+    "status": "active"
+  },
+  {
+    "id": "fee6",
+    "course_id": "cse",
+    "batch_id": "2025",
+    "term": "3rd Semester",
+    "fee_name": "3rd Semester Fee",
+    "amount": 57500,
+    "due_date": "30/08/2025",
+    "status": "active"
+  },
+  {
+    "id": "fee7",
+    "course_id": "cse",
+    "batch_id": "2025",
+    "term": "4th Semester",
+    "fee_name": "4th Semester Fee",
+    "amount": 45500,
+    "due_date": "30/01/2026",
+    "status": "active"
+  },
+  {
+    "id": "fee8",
+    "course_id": "cse",
+    "batch_id": "2025",
+    "term": "5th Semester",
+    "fee_name": "5th Semester Fee",
+    "amount": 45500,
+    "due_date": "30/08/2026",
+    "status": "active"
+  },
+  {
+    "id": "fee9",
+    "course_id": "cse",
+    "batch_id": "2026",
+    "term": "3rd Semester",
+    "fee_name": "3rd Semester Fee",
+    "amount": 58500,
+    "due_date": "06/05/2026",
+    "status": "active"
+  },
+  {
+    "id": "fee10",
+    "course_id": "cse",
+    "batch_id": "2026",
+    "term": "1st Semester",
+    "fee_name": "Admission Fee",
+    "amount": 10000,
+    "due_date": "19/03/2026",
+    "status": "active"
+  },
+  {
+    "id": "fee11",
+    "course_id": "civil",
+    "batch_id": "2024",
+    "term": "3rd Semester",
+    "fee_name": "3rd Semester Fee",
+    "amount": 57500,
+    "due_date": "30/08/2024",
+    "status": "active"
+  },
+  {
+    "id": "fee12",
+    "course_id": "civil",
+    "batch_id": "2024",
+    "term": "4th Semester",
+    "fee_name": "4th Semester Fee",
+    "amount": 45500,
+    "due_date": "30/01/2025",
+    "status": "active"
+  },
+  {
+    "id": "fee13",
+    "course_id": "civil",
+    "batch_id": "2024",
+    "term": "5th Semester",
+    "fee_name": "5th Semester Fee",
+    "amount": 45500,
+    "due_date": "30/08/2025",
+    "status": "active"
+  },
+  {
+    "id": "fee14",
+    "course_id": "civil",
+    "batch_id": "2024",
+    "term": "6th Semester",
+    "fee_name": "6th Semester Fee",
+    "amount": 45500,
+    "due_date": "30/01/2026",
+    "status": "active"
+  }
+]

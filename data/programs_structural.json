@@ -1,0 +1,12 @@
+[
+  {
+    "id": "btech-cse",
+    "name": "Bachelor of Technology in CSE",
+    "code": "BTECH-CSE",
+    "department_id": "cse",
+    "school_id": "soe",
+    "duration_years": 4,
+    "description": "B.Tech CSE program",
+    "status": "Active"
+  }
+]

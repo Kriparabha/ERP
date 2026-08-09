@@ -1,0 +1,930 @@
+[
+  {
+    "id": "gs-reg01",
+    "student_id": "REG01",
+    "student_name": "RAGHAV SHARMA",
+    "roll_no": "US-191-001-0158",
+    "registration_no": "19001643",
+    "college_school": "School of Engineering & Technology (SOE)",
+    "program_name": "B.TECH (HONS) IN COMPUTER SCIENCE & ENGINEERING",
+    "examination_title": "FINAL SEMESTER EXAMINATION - 2026 (Choice Based Credit System)",
+    "academic_year": "2022-2026",
+    "issue_date": "05-09-2026",
+    "cgpa": 8.57,
+    "result_status": "PASS WITH FIRST CLASS HONOURS",
+    "total_credits": 148,
+    "total_credit_points": 1269,
+    "semesters": [
+      {
+        "semester": "SEMESTER-1",
+        "sgpa": 8.09,
+        "total_pc": 22,
+        "total_cp": 178,
+        "papers": [
+          {
+            "code": "ENG-AE-1014",
+            "title": "ENGLISH COMMUNICATION",
+            "pc": 4,
+            "go": "B+",
+            "gp": 7,
+            "cp": 28
+          },
+          {
+            "code": "CSE-HC-1016",
+            "title": "COMPUTER PROGRAMMING IN C",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "MAT-HG-1026",
+            "title": "ENGINEERING MATHEMATICS - I",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "PHY-HG-1016",
+            "title": "PHYSICS FOR COMPUTING",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          }
+        ]
+      },
+      {
+        "semester": "SEMESTER-2",
+        "sgpa": 8.5,
+        "total_pc": 22,
+        "total_cp": 187,
+        "papers": [
+          {
+            "code": "ENV-AE-2014",
+            "title": "ENVIRONMENTAL SCIENCE",
+            "pc": 4,
+            "go": "A",
+            "gp": 8,
+            "cp": 32
+          },
+          {
+            "code": "CSE-HC-2016",
+            "title": "DATA STRUCTURES & ALGORITHMS",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "CSE-HC-2026",
+            "title": "DIGITAL LOGIC & COMPUTER DESIGN",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "MAT-HG-2026",
+            "title": "ENGINEERING MATHEMATICS - II",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          }
+        ]
+      },
+      {
+        "semester": "SEMESTER-3",
+        "sgpa": 8.79,
+        "total_pc": 28,
+        "total_cp": 246,
+        "papers": [
+          {
+            "code": "CSE-HC-3016",
+            "title": "OBJECT ORIENTED PROGRAMMING IN C++",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "CSE-HC-3026",
+            "title": "OPERATING SYSTEMS & SYSTEMS LAB",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "CSE-HC-3036",
+            "title": "DATABASE MANAGEMENT SYSTEMS",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "CSE-SE-3014",
+            "title": "WEB TECHNOLOGIES & APIS",
+            "pc": 4,
+            "go": "A+",
+            "gp": 9,
+            "cp": 36
+          },
+          {
+            "code": "MAT-HG-3016",
+            "title": "DISCRETE MATHEMATICAL STRUCTURES",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          }
+        ]
+      },
+      {
+        "semester": "SEMESTER-4",
+        "sgpa": 10,
+        "total_pc": 28,
+        "total_cp": 280,
+        "papers": [
+          {
+            "code": "CSE-HC-4016",
+            "title": "COMPUTER NETWORKS & ARCHITECTURE",
+            "pc": 6,
+            "go": "O",
+            "gp": 10,
+            "cp": 60
+          },
+          {
+            "code": "CSE-HC-4026",
+            "title": "THEORY OF COMPUTATION",
+            "pc": 6,
+            "go": "O",
+            "gp": 10,
+            "cp": 60
+          },
+          {
+            "code": "CSE-HC-4036",
+            "title": "SOFTWARE ENGINEERING & METRICS",
+            "pc": 6,
+            "go": "O",
+            "gp": 10,
+            "cp": 60
+          },
+          {
+            "code": "CSE-SE-4034",
+            "title": "SYSTEM DEVELOPMENT FIELDWORK",
+            "pc": 4,
+            "go": "O",
+            "gp": 10,
+            "cp": 40
+          },
+          {
+            "code": "MAT-HG-4016",
+            "title": "PROBABILITY & NUMERICAL METHODS",
+            "pc": 6,
+            "go": "O",
+            "gp": 10,
+            "cp": 60
+          }
+        ]
+      },
+      {
+        "semester": "SEMESTER-5",
+        "sgpa": 8.25,
+        "total_pc": 24,
+        "total_cp": 198,
+        "papers": [
+          {
+            "code": "CSE-HC-5016",
+            "title": "ARTIFICIAL INTELLIGENCE & NEURAL NETS",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "CSE-HC-5026",
+            "title": "COMPILER DESIGN & OPTIMIZATION",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "CSE-HE-5016",
+            "title": "CLOUD COMPUTING & VIRTUALIZATION",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "CSE-HE-5026",
+            "title": "CYBER SECURITY & CRYPTOGRAPHY",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          }
+        ]
+      },
+      {
+        "semester": "SEMESTER-6",
+        "sgpa": 7.5,
+        "total_pc": 24,
+        "total_cp": 180,
+        "papers": [
+          {
+            "code": "CSE-HC-6016",
+            "title": "DISTRIBUTED SYSTEMS & BIG DATA",
+            "pc": 6,
+            "go": "B+",
+            "gp": 7,
+            "cp": 42
+          },
+          {
+            "code": "CSE-HC-6026",
+            "title": "MACHINE LEARNING & DATA MINING",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "CSE-HE-6016",
+            "title": "INTERNET OF THINGS (IOT)",
+            "pc": 6,
+            "go": "B+",
+            "gp": 7,
+            "cp": 42
+          },
+          {
+            "code": "CSE-HE-6026",
+            "title": "CAPSTONE PROJECT & VIVA",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          }
+        ]
+      }
+    ],
+    "session_batch": "Batch 2022-2026 (Monsoon Session)"
+  },
+  {
+    "id": "gs-reg07",
+    "student_id": "REG07",
+    "student_name": "PRIYA MAJUMDAR",
+    "roll_no": "US-191-001-REG07",
+    "registration_no": "19064786",
+    "college_school": "School of Engineering & Technology (SOE)",
+    "program_name": "B.TECH CSE",
+    "session_batch": "Batch 2022-2026 (Monsoon Session)",
+    "examination_title": "FINAL SEMESTER EXAMINATION - 2026 (Choice Based Credit System)",
+    "academic_year": "2022-2026",
+    "issue_date": "07-08-2026",
+    "cgpa": 8.45,
+    "result_status": "PASS WITH FIRST CLASS HONOURS",
+    "total_credits": 148,
+    "total_credit_points": 1250,
+    "semesters": [
+      {
+        "semester": "SEMESTER-1",
+        "sgpa": 8,
+        "total_pc": 22,
+        "total_cp": 176,
+        "papers": [
+          {
+            "code": "ENG-AE-1014",
+            "title": "ENGLISH COMMUNICATION",
+            "pc": 4,
+            "go": "B+",
+            "gp": 7,
+            "cp": 28
+          },
+          {
+            "code": "CS-HC-1016",
+            "title": "COMPUTER FUNDAMENTALS & PROGRAMMING",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "MAT-HG-1016",
+            "title": "MATHEMATICS - I",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "PHY-HG-1016",
+            "title": "APPLIED PHYSICS",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          }
+        ]
+      },
+      {
+        "semester": "SEMESTER-2",
+        "sgpa": 8.4,
+        "total_pc": 22,
+        "total_cp": 184.8,
+        "papers": [
+          {
+            "code": "ENV-AE-2014",
+            "title": "ENVIRONMENTAL SCIENCE",
+            "pc": 4,
+            "go": "A",
+            "gp": 8,
+            "cp": 32
+          },
+          {
+            "code": "CS-HC-2016",
+            "title": "DATA STRUCTURES & PROGRAMMING LAB",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "CS-HC-2026",
+            "title": "DIGITAL LOGIC CIRCUITS",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "MAT-HG-2016",
+            "title": "MATHEMATICS - II",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gs-stu01",
+    "student_id": "STU01",
+    "student_name": "SIA",
+    "roll_no": "US-191-001-STU01",
+    "registration_no": "19025690",
+    "college_school": "School of Engineering & Technology (SOE)",
+    "program_name": "COMPUTER SCIENCE & ENGINEERING",
+    "session_batch": "Batch 2022-2026 (Monsoon Session)",
+    "examination_title": "FINAL SEMESTER EXAMINATION - 2026 (Choice Based Credit System)",
+    "academic_year": "2022-2026",
+    "issue_date": "07-08-2026",
+    "cgpa": 8.45,
+    "result_status": "PASS WITH FIRST CLASS HONOURS",
+    "total_credits": 148,
+    "total_credit_points": 1250,
+    "semesters": [
+      {
+        "semester": "SEMESTER-1",
+        "sgpa": 8,
+        "total_pc": 22,
+        "total_cp": 176,
+        "papers": [
+          {
+            "code": "ENG-AE-1014",
+            "title": "ENGLISH COMMUNICATION",
+            "pc": 4,
+            "go": "B+",
+            "gp": 7,
+            "cp": 28
+          },
+          {
+            "code": "CS-HC-1016",
+            "title": "COMPUTER FUNDAMENTALS & PROGRAMMING",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "MAT-HG-1016",
+            "title": "MATHEMATICS - I",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "PHY-HG-1016",
+            "title": "APPLIED PHYSICS",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          }
+        ]
+      },
+      {
+        "semester": "SEMESTER-2",
+        "sgpa": 8.4,
+        "total_pc": 22,
+        "total_cp": 184.8,
+        "papers": [
+          {
+            "code": "ENV-AE-2014",
+            "title": "ENVIRONMENTAL SCIENCE",
+            "pc": 4,
+            "go": "A",
+            "gp": 8,
+            "cp": 32
+          },
+          {
+            "code": "CS-HC-2016",
+            "title": "DATA STRUCTURES & PROGRAMMING LAB",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "CS-HC-2026",
+            "title": "DIGITAL LOGIC CIRCUITS",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "MAT-HG-2016",
+            "title": "MATHEMATICS - II",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gs-reg02",
+    "student_id": "REG02",
+    "student_name": "SIAA",
+    "roll_no": "US-191-001-REG02",
+    "registration_no": "19003697",
+    "college_school": "School of Engineering & Technology (SOE)",
+    "program_name": "COMPUTER SCIENCE & ENGINEERING",
+    "session_batch": "Batch 2022-2026 (Monsoon Session)",
+    "examination_title": "FINAL SEMESTER EXAMINATION - 2026 (Choice Based Credit System)",
+    "academic_year": "2022-2026",
+    "issue_date": "07-08-2026",
+    "cgpa": 8.38,
+    "result_status": "PASS WITH FIRST CLASS HONOURS",
+    "total_credits": 44,
+    "total_credit_points": 368.5,
+    "semesters": [
+      {
+        "semester": "SEMESTER-1",
+        "sgpa": 8.25,
+        "total_pc": 22,
+        "total_cp": 181.5,
+        "papers": [
+          {
+            "code": "ENG-AE-1014",
+            "title": "ENGLISH COMMUNICATION",
+            "pc": 4,
+            "go": "B+",
+            "gp": 7,
+            "cp": 28
+          },
+          {
+            "code": "CSE-HC-1016",
+            "title": "COMPUTER PROGRAMMING IN C",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "MAT-HG-1026",
+            "title": "ENGINEERING MATHEMATICS - I",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "PHY-HG-1016",
+            "title": "PHYSICS FOR COMPUTING",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          }
+        ]
+      },
+      {
+        "semester": "SEMESTER-2",
+        "sgpa": 8.5,
+        "total_pc": 22,
+        "total_cp": 187,
+        "papers": [
+          {
+            "code": "ENV-AE-2014",
+            "title": "ENVIRONMENTAL SCIENCE",
+            "pc": 4,
+            "go": "A",
+            "gp": 8,
+            "cp": 32
+          },
+          {
+            "code": "CSE-HC-2016",
+            "title": "DATA STRUCTURES & ALGORITHMS",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "CSE-HC-2026",
+            "title": "DIGITAL LOGIC & COMPUTER DESIGN",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "MAT-HG-2026",
+            "title": "ENGINEERING MATHEMATICS - II",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gs-reg03",
+    "student_id": "REG03",
+    "student_name": "ZAA",
+    "roll_no": "US-191-001-REG03",
+    "registration_no": "19031507",
+    "college_school": "School of Engineering & Technology (SOE)",
+    "program_name": "COMPUTER SCIENCE & ENGINEERING",
+    "session_batch": "Batch 2022-2026 (Monsoon Session)",
+    "examination_title": "FINAL SEMESTER EXAMINATION - 2026 (Choice Based Credit System)",
+    "academic_year": "2022-2026",
+    "issue_date": "07-08-2026",
+    "cgpa": 8.38,
+    "result_status": "PASS WITH FIRST CLASS HONOURS",
+    "total_credits": 44,
+    "total_credit_points": 368.5,
+    "semesters": [
+      {
+        "semester": "SEMESTER-1",
+        "sgpa": 8.25,
+        "total_pc": 22,
+        "total_cp": 181.5,
+        "papers": [
+          {
+            "code": "ENG-AE-1014",
+            "title": "ENGLISH COMMUNICATION",
+            "pc": 4,
+            "go": "B+",
+            "gp": 7,
+            "cp": 28
+          },
+          {
+            "code": "CSE-HC-1016",
+            "title": "COMPUTER PROGRAMMING IN C",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "MAT-HG-1026",
+            "title": "ENGINEERING MATHEMATICS - I",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "PHY-HG-1016",
+            "title": "PHYSICS FOR COMPUTING",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          }
+        ]
+      },
+      {
+        "semester": "SEMESTER-2",
+        "sgpa": 8.5,
+        "total_pc": 22,
+        "total_cp": 187,
+        "papers": [
+          {
+            "code": "ENV-AE-2014",
+            "title": "ENVIRONMENTAL SCIENCE",
+            "pc": 4,
+            "go": "A",
+            "gp": 8,
+            "cp": 32
+          },
+          {
+            "code": "CSE-HC-2016",
+            "title": "DATA STRUCTURES & ALGORITHMS",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "CSE-HC-2026",
+            "title": "DIGITAL LOGIC & COMPUTER DESIGN",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "MAT-HG-2026",
+            "title": "ENGINEERING MATHEMATICS - II",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gs-reg02-pharm",
+    "student_id": "REG02_PHARM",
+    "student_name": "ANANYA SEN",
+    "roll_no": "US-191-001-0159",
+    "registration_no": "19001644",
+    "college_school": "Girijananda Chowdhury Institute of Pharmaceutical Science",
+    "program_name": "B.PHARM GUWAHATI",
+    "session_batch": "Batch 2022-2026 (Monsoon Session)",
+    "examination_title": "FINAL SEMESTER EXAMINATION - 2026 (Choice Based Credit System)",
+    "academic_year": "2022-2026",
+    "issue_date": "05-09-2026",
+    "cgpa": 8.75,
+    "result_status": "PASS WITH FIRST CLASS HONOURS",
+    "total_credits": 46,
+    "total_credit_points": 397,
+    "semesters": [
+      {
+        "semester": "SEMESTER-1",
+        "sgpa": 8.5,
+        "total_pc": 22,
+        "total_cp": 187,
+        "papers": [
+          {
+            "code": "BP101T",
+            "title": "HUMAN ANATOMY AND PHYSIOLOGY I",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "BP102T",
+            "title": "PHARMACEUTICAL ANALYSIS I",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "BP103T",
+            "title": "PHARMACEUTICS I",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "BP104T",
+            "title": "PHARMACEUTICAL INORGANIC CHEMISTRY",
+            "pc": 4,
+            "go": "A",
+            "gp": 8,
+            "cp": 31
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gs-stu12345",
+    "student_id": "STU12345",
+    "student_name": "RITU BANIYA",
+    "roll_no": "US-191-001-STU12345",
+    "registration_no": "19006532",
+    "college_school": "School of Engineering & Technology (SOE)",
+    "program_name": "COMPUTER SCIENCE & ENGINEERING",
+    "session_batch": "Batch 2022-2026 (Monsoon Session)",
+    "examination_title": "FINAL SEMESTER EXAMINATION - 2026 (Choice Based Credit System)",
+    "academic_year": "2022-2026",
+    "issue_date": "07-08-2026",
+    "cgpa": 8.38,
+    "result_status": "PASS WITH FIRST CLASS HONOURS",
+    "total_credits": 44,
+    "total_credit_points": 368.5,
+    "semesters": [
+      {
+        "semester": "SEMESTER-1",
+        "sgpa": 8.25,
+        "total_pc": 22,
+        "total_cp": 181.5,
+        "papers": [
+          {
+            "code": "ENG-AE-1014",
+            "title": "ENGLISH COMMUNICATION",
+            "pc": 4,
+            "go": "B+",
+            "gp": 7,
+            "cp": 28
+          },
+          {
+            "code": "CSE-HC-1016",
+            "title": "COMPUTER PROGRAMMING IN C",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "MAT-HG-1026",
+            "title": "ENGINEERING MATHEMATICS - I",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "PHY-HG-1016",
+            "title": "PHYSICS FOR COMPUTING",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          }
+        ]
+      },
+      {
+        "semester": "SEMESTER-2",
+        "sgpa": 8.5,
+        "total_pc": 22,
+        "total_cp": 187,
+        "papers": [
+          {
+            "code": "ENV-AE-2014",
+            "title": "ENVIRONMENTAL SCIENCE",
+            "pc": 4,
+            "go": "A",
+            "gp": 8,
+            "cp": 32
+          },
+          {
+            "code": "CSE-HC-2016",
+            "title": "DATA STRUCTURES & ALGORITHMS",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "CSE-HC-2026",
+            "title": "DIGITAL LOGIC & COMPUTER DESIGN",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "MAT-HG-2026",
+            "title": "ENGINEERING MATHEMATICS - II",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gs-stu1234567",
+    "student_id": "STU1234567",
+    "student_name": "NIPS RABHA",
+    "roll_no": "US-191-001-STU1234567",
+    "registration_no": "19005632",
+    "college_school": "School of Engineering & Technology (SOE)",
+    "program_name": "COMPUTER SCIENCE & ENGINEERING",
+    "session_batch": "Batch 2022-2026 (Monsoon Session)",
+    "examination_title": "FINAL SEMESTER EXAMINATION - 2026 (Choice Based Credit System)",
+    "academic_year": "2022-2026",
+    "issue_date": "07-08-2026",
+    "cgpa": 8.3,
+    "result_status": "PASS WITH FIRST CLASS HONOURS",
+    "total_credits": 44,
+    "total_credit_points": 365,
+    "semesters": [
+      {
+        "semester": "SEMESTER-1",
+        "sgpa": 8.09,
+        "total_pc": 22,
+        "total_cp": 178,
+        "papers": [
+          {
+            "code": "ENG-AE-1014",
+            "title": "ENGLISH COMMUNICATION",
+            "pc": 4,
+            "go": "B+",
+            "gp": 7,
+            "cp": 28
+          },
+          {
+            "code": "CSE-HC-1016",
+            "title": "COMPUTER PROGRAMMING IN C",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "MAT-HG-1026",
+            "title": "ENGINEERING MATHEMATICS - I",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "PHY-HG-1016",
+            "title": "PHYSICS FOR COMPUTING",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          }
+        ]
+      },
+      {
+        "semester": "SEMESTER-2",
+        "sgpa": 8.5,
+        "total_pc": 22,
+        "total_cp": 187,
+        "papers": [
+          {
+            "code": "ENV-AE-2014",
+            "title": "ENVIRONMENTAL SCIENCE",
+            "pc": 4,
+            "go": "A",
+            "gp": 8,
+            "cp": 32
+          },
+          {
+            "code": "CSE-HC-2016",
+            "title": "DATA STRUCTURES & ALGORITHMS",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          },
+          {
+            "code": "CSE-HC-2026",
+            "title": "DIGITAL LOGIC & COMPUTER DESIGN",
+            "pc": 6,
+            "go": "A",
+            "gp": 8,
+            "cp": 48
+          },
+          {
+            "code": "MAT-HG-2026",
+            "title": "ENGINEERING MATHEMATICS - II",
+            "pc": 6,
+            "go": "A+",
+            "gp": 9,
+            "cp": 54
+          }
+        ]
+      }
+    ]
+  }
+]
