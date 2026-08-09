@@ -605,7 +605,7 @@ if (process.env.DATABASE_URL) {
   try {
     pool = new Pool({
       connectionString: process.env.DATABASE_URL,
-      connectionTimeoutMillis: 3000,
+      connectionTimeoutMillis: 1000,
     });
     isPostgres = true;
   } catch (err) {
@@ -617,6 +617,7 @@ if (process.env.DATABASE_URL) {
 // --- MongoDB Setup & Caching ---
 let cachedClient: MongoClient | null = null;
 let cachedDb: Db | null = null;
+let mongoFailedUntil = 0;
 
 async function connectToMongo(): Promise<{ client: MongoClient; db: Db }> {
   const uri = process.env.MONGODB_URI;
@@ -625,20 +626,30 @@ async function connectToMongo(): Promise<{ client: MongoClient; db: Db }> {
   if (cachedClient && cachedDb) {
     return { client: cachedClient, db: cachedDb };
   }
+
+  if (Date.now() < mongoFailedUntil) {
+    throw new Error('MongoDB connection skipped due to recent offline timeout');
+  }
   
-  const client = new MongoClient(uri, {
-    connectTimeoutMS: 5000,
-  });
-  await client.connect();
-  
-  // Extract db name from URI or fallback to 'student_db'
-  const urlParts = uri.split('?')[0].split('/');
-  const dbName = urlParts[urlParts.length - 1] || 'student_db';
-  
-  const db = client.db(dbName);
-  cachedClient = client;
-  cachedDb = db;
-  return { client, db };
+  try {
+    const client = new MongoClient(uri, {
+      connectTimeoutMS: 1000,
+      serverSelectionTimeoutMS: 1000,
+    });
+    await client.connect();
+    
+    // Extract db name from URI or fallback to 'student_db'
+    const urlParts = uri.split('?')[0].split('/');
+    const dbName = urlParts[urlParts.length - 1] || 'student_db';
+    
+    const db = client.db(dbName);
+    cachedClient = client;
+    cachedDb = db;
+    return { client, db };
+  } catch (err) {
+    mongoFailedUntil = Date.now() + 30000; // Cache connection failure for 30 seconds
+    throw err;
+  }
 }
 
 // Helper to get active collection or null
